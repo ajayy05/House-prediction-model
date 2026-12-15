@@ -47,15 +47,15 @@ Linear Regression is a supervised Machine Learning algorithm used to predict con
 In this project, it is used to estimate house prices based on property features.
 
 ## 📂 Project Structure
-
 ```text
 House-Price-Prediction-ML/
 │
-├── app.py
-├── Myai.pkl
-├── README.md
-└── requirements.txt
-```
+├── Model_training.ipynb   # Model training and evaluation
+├── Myai.pkl               # Trained ML model
+├── data.csv               # Dataset
+├── houseweb.py            # Streamlit web application
+├── requirements.txt       # Required Python libraries
+└── README.md              # Project documentation
 
 ## ⚙️ Installation and Setup
 
